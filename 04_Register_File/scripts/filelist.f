@@ -1,0 +1,3 @@
+04_Register_File/rtl/register_file_pkg.sv
+04_Register_File/rtl/register_file_3r2w.sv
+04_Register_File/tb/tb_register_file_3r2w.sv
